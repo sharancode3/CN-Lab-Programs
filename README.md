@@ -1,6 +1,6 @@
-# Computer Networks Laboratory Programs
+# Computer Networks Laboratory (All Programs 1 to 16)
 
-Comprehensive Cisco Packet Tracer simulations and network programming implementations for the Computer Networks Laboratory. This repository covers network layer routing protocols, switching and hub operations, dynamic host addressing, application services (DNS, Web, Telnet), packet lifetime (TTL) simulation, Address Resolution Protocol (ARP), VLAN topologies, wireless network configuration, and Part B network socket programming / algorithms.
+Comprehensive Cisco Packet Tracer simulations (Cycle 1: Programs 1 to 12) and network socket programming / algorithm implementations (Cycle 2: Programs 13 to 16) for the Computer Networks Laboratory course at B.M.S. College of Engineering.
 
 ## Student Details
 
@@ -9,145 +9,150 @@ Comprehensive Cisco Packet Tracer simulations and network programming implementa
 | **Name** | Sharan S |
 | **USN** | 1BM24CS264 |
 | **Section** | 5J |
+| **Institution** | B.M.S. College of Engineering, Bengaluru |
 
 ---
 
-## Index of Programs
+## Index of All 16 Programs
 
-### Part A: Cisco Packet Tracer Simulations
+### Cycle 1: Cisco Packet Tracer Simulations (Programs 1 – 12)
 | Program | Packet File | Output / Screenshot(s) | Description |
 | :--- | :--- | :--- | :--- |
-| **Lab 1** | [`1BM24CS264-CN-LAB1.pkt`](1BM24CS264-CN-LAB1.pkt) | [`1BM24CS264-CN-LAB1-output.png`](1BM24CS264-CN-LAB1-output.png) | Communication using a switch and a hub |
-| **Lab 2** | [`1BM24CS264-CN-LAB2.pkt`](1BM24CS264-CN-LAB2.pkt) | [`1BM24CS264-CN-LAB2-output.png`](1BM24CS264-CN-LAB2-output.png) | Router interfaces and connectivity testing (Ping, Unreachable, Timed Out) |
-| **Lab 3** | [`1BM24CS264-CN-LAB3.pkt`](1BM24CS264-CN-LAB3.pkt) | [`1BM24CS264-CN-LAB3-output.png`](1BM24CS264-CN-LAB3-output.png) | DHCP configuration within and outside a LAN |
-| **Lab 4** | [`1BM24CS264-CN-LAB4.pkt`](1BM24CS264-CN-LAB4.pkt) | [`Topology`](1BM24CS264-CN-LAB4-topology.png) • [`CLI Ping`](1BM24CS264-CN-LAB4-cli-ping.png) | Static route and default route configuration |
-| **Lab 5** | [`1BM24CS264-CN-LAB5.pkt`](1BM24CS264-CN-LAB5.pkt) | [`Servers`](1BM24CS264-CN-LAB5-servers.png) • [`Ping Test`](1BM24CS264-CN-LAB5-ping-test.png) • [`Web Browser`](1BM24CS264-CN-LAB5-web-browser.png) | Web Server (HTTP) and DNS Server configuration within a LAN |
-| **Lab 6** | [`1BM24CS264-CN-LAB6.pkt`](1BM24CS264-CN-LAB6.pkt) | [`1BM24CS264-CN-LAB6-telnet.png`](1BM24CS264-CN-LAB6-telnet.png) | TELNET remote router access and administration |
-| **Lab 7** | [`1BM24CS264-CN-LAB7.pkt`](1BM24CS264-CN-LAB7.pkt) | [`1BM24CS264-CN-LAB7-rip-route.png`](1BM24CS264-CN-LAB7-rip-route.png) | Dynamic routing using RIP (Routing Information Protocol) |
-| **Lab 8** | [`1BM24CS264-CN-LAB8.pkt`](1BM24CS264-CN-LAB8.pkt) | [`Topology`](1BM24CS264-CN-LAB8-topology.png) • [`CLI`](1BM24CS264-CN-LAB8-ospf-cli.png) • [`Protocols`](1BM24CS264-CN-LAB8-protocols.png) | Dynamic routing using OSPF (Open Shortest Path First) |
-| **Program 9** | *Demonstrated via Lab 7 & 8* | [`TTL Hops 1–5 (9 Screenshots)`](#hop-by-hop-simulation-screenshots) | Demonstration of Packet TTL (Time to Live) / Packet Lifetime |
-| **Lab 10** | [`1BM24CS264-CN-LAB10.pkt`](1BM24CS264-CN-LAB10.pkt) | [`ARP Empty`](1BM24CS264-CN-LAB10-arp-empty.png) • [`ARP Resolved`](1BM24CS264-CN-LAB10-arp-resolved.png) | Address Resolution Protocol (ARP) operation and ARP table inspection |
-| **Lab 11** | [`1BM24CS264-CN-LAB11.pkt`](1BM24CS264-CN-LAB11.pkt) | [`1BM24CS264-CN-LAB11-output.png`](1BM24CS264-CN-LAB11-output.png) | Multi-switch LAN / VLAN topology and connectivity verification |
-| **Lab 12** | [`1BM24CS264-CN-LAB12.pkt`](1BM24CS264-CN-LAB12.pkt) | [`1BM24CS264-CN-LAB12-output.png`](1BM24CS264-CN-LAB12-output.png) | Wireless LAN (WLAN) configuration using Access Point / Wireless Router |
+| **Program 1** | [`1BM24CS264-CN-LAB1.pkt`](1BM24CS264-CN-LAB1.pkt) | [`1BM24CS264-CN-LAB1-output.png`](1BM24CS264-CN-LAB1-output.png) | Communication using a switch and a hub |
+| **Program 2** | [`1BM24CS264-CN-LAB2.pkt`](1BM24CS264-CN-LAB2.pkt) | [`1BM24CS264-CN-LAB2-output.png`](1BM24CS264-CN-LAB2-output.png) | Router interfaces and connectivity testing (Ping, Unreachable, Timed Out) |
+| **Program 3** | [`1BM24CS264-CN-LAB3.pkt`](1BM24CS264-CN-LAB3.pkt) | [`1BM24CS264-CN-LAB3-output.png`](1BM24CS264-CN-LAB3-output.png) | DHCP configuration within and outside a LAN |
+| **Program 4** | [`1BM24CS264-CN-LAB4.pkt`](1BM24CS264-CN-LAB4.pkt) | [`Topology`](1BM24CS264-CN-LAB4-topology.png) • [`CLI Ping`](1BM24CS264-CN-LAB4-cli-ping.png) | Static route and default route configuration |
+| **Program 5** | [`1BM24CS264-CN-LAB5.pkt`](1BM24CS264-CN-LAB5.pkt) | [`Servers`](1BM24CS264-CN-LAB5-servers.png) • [`Ping Test`](1BM24CS264-CN-LAB5-ping-test.png) • [`Web Browser`](1BM24CS264-CN-LAB5-web-browser.png) | Web Server (HTTP) and DNS Server configuration within a LAN |
+| **Program 6** | [`1BM24CS264-CN-LAB6.pkt`](1BM24CS264-CN-LAB6.pkt) | [`1BM24CS264-CN-LAB6-telnet.png`](1BM24CS264-CN-LAB6-telnet.png) | TELNET remote router access and administration |
+| **Program 7** | [`1BM24CS264-CN-LAB7.pkt`](1BM24CS264-CN-LAB7.pkt) | [`1BM24CS264-CN-LAB7-rip-route.png`](1BM24CS264-CN-LAB7-rip-route.png) | Dynamic routing using RIP (Routing Information Protocol) |
+| **Program 8** | [`1BM24CS264-CN-LAB8.pkt`](1BM24CS264-CN-LAB8.pkt) | [`Topology`](1BM24CS264-CN-LAB8-topology.png) • [`CLI`](1BM24CS264-CN-LAB8-ospf-cli.png) • [`Protocols`](1BM24CS264-CN-LAB8-protocols.png) | Dynamic routing using OSPF (Open Shortest Path First) |
+| **Program 9** | *Demonstrated via Lab 7 & 8* | [`TTL Hops 1–5 (9 Screenshots)`](#program-9-demonstration-of-packet-ttl-time-to-live--packet-lifetime) | Demonstration of Packet TTL (Time to Live) / Packet Lifetime |
+| **Program 10** | [`1BM24CS264-CN-LAB10.pkt`](1BM24CS264-CN-LAB10.pkt) | [`ARP Empty`](1BM24CS264-CN-LAB10-arp-empty.png) • [`ARP Resolved`](1BM24CS264-CN-LAB10-arp-resolved.png) | Address Resolution Protocol (ARP) operation and ARP table inspection |
+| **Program 11** | [`1BM24CS264-CN-LAB11.pkt`](1BM24CS264-CN-LAB11.pkt) | [`1BM24CS264-CN-LAB11-output.png`](1BM24CS264-CN-LAB11-output.png) | Multi-switch LAN / VLAN topology and connectivity verification |
+| **Program 12** | [`1BM24CS264-CN-LAB12.pkt`](1BM24CS264-CN-LAB12.pkt) | [`1BM24CS264-CN-LAB12-output.png`](1BM24CS264-CN-LAB12-output.png) | Wireless LAN (WLAN) configuration using Access Point / Wireless Router |
 
-### Part B: Network Programming & Algorithms
-| Program | Implementation File | Description |
-| :--- | :--- | :--- |
-| **Part B - 4** | [`1BM24CS264-CN-PartB_4.c`](1BM24CS264-CN-PartB_4.c) | Cyclic Redundancy Check (CRC-CCITT) error detection in C |
-| **Part B - Suite** | [`Part_B_Lab_Programs.ipynb`](Part_B_Lab_Programs.ipynb) | Leaky Bucket congestion control, TCP Socket File Transfer, UDP Socket File Transfer |
+### Cycle 2: Network Programming & Algorithms (Programs 13 – 16)
+| Program | Implementation File | Output / Screenshot | Description |
+| :--- | :--- | :--- | :--- |
+| **Program 13** | [`1BM24CS264-CN-PRG13-LeakyBucket.py`](1BM24CS264-CN-PRG13-LeakyBucket.py) | [`1BM24CS264-CN-PRG13-output.png`](1BM24CS264-CN-PRG13-output.png) | Leaky Bucket congestion control / traffic shaping algorithm in Python |
+| **Program 14** | [`1BM24CS264-CN-PRG14-TCP-FileTransfer.py`](1BM24CS264-CN-PRG14-TCP-FileTransfer.py) | [`1BM24CS264-CN-PRG14-output.png`](1BM24CS264-CN-PRG14-output.png) | Client-Server file transfer program using TCP stream sockets |
+| **Program 15** | [`1BM24CS264-CN-PRG15-UDP-FileTransfer.py`](1BM24CS264-CN-PRG15-UDP-FileTransfer.py) | [`1BM24CS264-CN-PRG15-output.png`](1BM24CS264-CN-PRG15-output.png) | Client-Server file transfer program using UDP datagram sockets |
+| **Program 16** | [`1BM24CS264-CN-PRG16-CRC.c`](1BM24CS264-CN-PRG16-CRC.c) | [`1BM24CS264-CN-PRG16-output.png`](1BM24CS264-CN-PRG16-output.png) | Cyclic Redundancy Check (CRC-CCITT) error detection in C |
+
+*Note: The Jupyter Notebook [`Part_B_Lab_Programs.ipynb`](Part_B_Lab_Programs.ipynb) contains interactive test suites for Programs 13, 14, and 15.*
 
 ---
 
 ## Detailed Lab Programs & Visual Proofs
 
-### Lab 1: Communication Using a Switch and a Hub
+### Program 1: Communication Using a Switch and a Hub
 - **Packet File**: [`1BM24CS264-CN-LAB1.pkt`](1BM24CS264-CN-LAB1.pkt)
 - **Screenshot**: [`1BM24CS264-CN-LAB1-output.png`](1BM24CS264-CN-LAB1-output.png)
 - **Objective**: Create a network topology and simulate sending simple PDUs from source to destination using both a hub and a switch as connecting devices; demonstrate ICMP ping messages.
 - **Expected Observation**: Devices connected to the switch forward frames selectively based on MAC address learning, while the hub broadcasts incoming frames to all ports. End devices communicate successfully within their respective LAN segments.
 
 #### Screenshot:
-![Lab 1 Output](1BM24CS264-CN-LAB1-output.png)
+![Program 1 Output](1BM24CS264-CN-LAB1-output.png)
 
 ---
 
-### Lab 2: Router Interfaces and Connectivity Testing
+### Program 2: Router Interfaces and Connectivity Testing
 - **Packet File**: [`1BM24CS264-CN-LAB2.pkt`](1BM24CS264-CN-LAB2.pkt)
 - **Screenshot**: [`1BM24CS264-CN-LAB2-output.png`](1BM24CS264-CN-LAB2-output.png)
 - **Objective**: Configure IP addresses on router interfaces (FastEthernet 0/0 and 0/1) and explore ICMP diagnostic messages: *ping replies*, *destination host unreachable*, *request timed out*.
 - **Expected Observation**: Valid direct links yield prompt replies; unconfigured routes generate `Destination host unreachable`, while inactive links result in `Request timed out`.
 
 #### Screenshot:
-![Lab 2 Output](1BM24CS264-CN-LAB2-output.png)
+![Program 2 Output](1BM24CS264-CN-LAB2-output.png)
 
 ---
 
-### Lab 3: DHCP Configuration Within and Outside a LAN
+### Program 3: DHCP Configuration Within and Outside a LAN
 - **Packet File**: [`1BM24CS264-CN-LAB3.pkt`](1BM24CS264-CN-LAB3.pkt)
 - **Screenshot**: [`1BM24CS264-CN-LAB3-output.png`](1BM24CS264-CN-LAB3-output.png)
 - **Objective**: Configure a centralized DHCP server to distribute dynamic IP addresses, default gateways, and DNS settings to clients within the local LAN and to remote LANs via a router DHCP relay agent (`ip helper-address`).
 - **Expected Observation**: Host PCs receive IP addresses automatically from their designated IP pools (`10.0.0.x` and `20.0.0.x`), and inter-LAN communication succeeds.
 
 #### Screenshot:
-![Lab 3 Output](1BM24CS264-CN-LAB3-output.png)
+![Program 3 Output](1BM24CS264-CN-LAB3-output.png)
 
 ---
 
-### Lab 4: Static and Default Routing
+### Program 4: Static and Default Routing
 - **Packet File**: [`1BM24CS264-CN-LAB4.pkt`](1BM24CS264-CN-LAB4.pkt)
 - **Screenshots**: [`Topology`](1BM24CS264-CN-LAB4-topology.png) • [`CLI Ping`](1BM24CS264-CN-LAB4-cli-ping.png)
 - **Objective**: Configure static routes (`ip route <destination-network> <subnet-mask> <next-hop>`) on the central router and default static routes (`0.0.0.0 0.0.0.0`) on edge routers.
-- **Expected Observation**: Routing tables display static (`S`) and static default (`S*`) entries. End-to-end ping between remote subnets (`10.0.0.10` and `40.0.0.10`) completes with full reply packets.
+- **Expected Observation**: Routing tables display static (`S`) and static default (`S*`) entries. End-to-end ping between remote subnets completes with full reply packets.
 
 #### Screenshots:
 **Topology & PDU Simulation:**
-![Lab 4 Topology](1BM24CS264-CN-LAB4-topology.png)
+![Program 4 Topology](1BM24CS264-CN-LAB4-topology.png)
 
 **CLI Ping Verification:**
-![Lab 4 CLI Ping](1BM24CS264-CN-LAB4-cli-ping.png)
+![Program 4 CLI Ping](1BM24CS264-CN-LAB4-cli-ping.png)
 
 ---
 
-### Lab 5: Web Server and DNS Configuration Within a LAN
+### Program 5: Web Server and DNS Configuration Within a LAN
 - **Packet File**: [`1BM24CS264-CN-LAB5.pkt`](1BM24CS264-CN-LAB5.pkt)
 - **Screenshots**: [`Servers`](1BM24CS264-CN-LAB5-servers.png) • [`Ping Test`](1BM24CS264-CN-LAB5-ping-test.png) • [`Web Browser`](1BM24CS264-CN-LAB5-web-browser.png)
 - **Objective**: Configure HTTP Web Server services and DNS Server records (A Record: `www.mysite.com` -> `10.0.0.20`) inside a local area network.
-- **Expected Observation**: Client PC resolves the domain name via DNS ping queries and renders the hosted webpage (`Welcome to My Website`) in the Cisco Packet Tracer web browser.
+- **Expected Observation**: Client PC resolves the domain name via DNS queries and renders the hosted webpage (`Welcome to My Website`) in the Cisco Packet Tracer web browser.
 
 #### Screenshots:
 **Server Configurations & Topology:**
-![Lab 5 Servers](1BM24CS264-CN-LAB5-servers.png)
+![Program 5 Servers](1BM24CS264-CN-LAB5-servers.png)
 
 **Command Prompt DNS Ping Test:**
-![Lab 5 Ping Test](1BM24CS264-CN-LAB5-ping-test.png)
+![Program 5 Ping Test](1BM24CS264-CN-LAB5-ping-test.png)
 
 **Web Browser Domain Verification:**
-![Lab 5 Web Browser](1BM24CS264-CN-LAB5-web-browser.png)
+![Program 5 Web Browser](1BM24CS264-CN-LAB5-web-browser.png)
 
 ---
 
-### Lab 6: TELNET Remote Access to Router
+### Program 6: TELNET Remote Access to Router
 - **Packet File**: [`1BM24CS264-CN-LAB6.pkt`](1BM24CS264-CN-LAB6.pkt)
 - **Screenshot**: [`1BM24CS264-CN-LAB6-telnet.png`](1BM24CS264-CN-LAB6-telnet.png)
 - **Objective**: Configure Virtual Terminal (VTY) lines `0 4` on a router with password authentication, MD5-encrypted `enable secret`, and access the router remotely from an administrator PC via Telnet.
 - **Expected Observation**: Successful login authentication through `telnet 10.0.0.1`, verification of active sessions with `show users`, and router interface inspection via `show ip interface brief`.
 
 #### Screenshot:
-![Lab 6 Telnet Session](1BM24CS264-CN-LAB6-telnet.png)
+![Program 6 Telnet Session](1BM24CS264-CN-LAB6-telnet.png)
 
 ---
 
-### Lab 7: Dynamic Routing Using RIP (Routing Information Protocol)
+### Program 7: Dynamic Routing Using RIP (Routing Information Protocol)
 - **Packet File**: [`1BM24CS264-CN-LAB7.pkt`](1BM24CS264-CN-LAB7.pkt)
 - **Screenshot**: [`1BM24CS264-CN-LAB7-rip-route.png`](1BM24CS264-CN-LAB7-rip-route.png)
 - **Objective**: Configure RIP dynamic distance-vector routing on a 3-router network topology. Advertise connected classful networks under `router rip`.
 - **Expected Observation**: Routers exchange routing tables periodically (every 30 seconds). `show ip route` shows dynamically learned `R` routes with Administrative Distance 120 and hop counts. End-to-end ping between hosts across all three routers is verified.
 
 #### Screenshot:
-![Lab 7 RIP Routing](1BM24CS264-CN-LAB7-rip-route.png)
+![Program 7 RIP Routing](1BM24CS264-CN-LAB7-rip-route.png)
 
 ---
 
-### Lab 8: Dynamic Routing Using OSPF (Open Shortest Path First)
+### Program 8: Dynamic Routing Using OSPF (Open Shortest Path First)
 - **Packet File**: [`1BM24CS264-CN-LAB8.pkt`](1BM24CS264-CN-LAB8.pkt)
 - **Screenshots**: [`Topology`](1BM24CS264-CN-LAB8-topology.png) • [`CLI`](1BM24CS264-CN-LAB8-ospf-cli.png) • [`Protocols`](1BM24CS264-CN-LAB8-protocols.png)
 - **Objective**: Configure OSPF link-state routing using process IDs, inverse wildcard masks, and backbone Area 0 (`network <net-ip> <wildcard> area 0`).
-- **Expected Observation**: Routers establish OSPF adjacency, populate link-state databases, and populate routing tables with `O` entries (Administrative Distance 110). Verified using `show ip route ospf` and `show ip protocols`.
+- **Expected Observation**: Routers establish OSPF adjacency, populate link-state databases, and build routing tables with `O` entries (Administrative Distance 110). Verified using `show ip route ospf` and `show ip protocols`.
 
 #### Screenshots:
 **OSPF Network Topology:**
-![Lab 8 Topology](1BM24CS264-CN-LAB8-topology.png)
+![Program 8 Topology](1BM24CS264-CN-LAB8-topology.png)
 
 **CLI OSPF Configuration:**
-![Lab 8 OSPF CLI](1BM24CS264-CN-LAB8-ospf-cli.png)
+![Program 8 OSPF CLI](1BM24CS264-CN-LAB8-ospf-cli.png)
 
 **OSPF Protocol Details & Route Verification:**
-![Lab 8 Protocols](1BM24CS264-CN-LAB8-protocols.png)
+![Program 8 Protocols](1BM24CS264-CN-LAB8-protocols.png)
 
 ---
 
 ### Program 9: Demonstration of Packet TTL (Time to Live) / Packet Lifetime
-- **Implementation**: Performed directly on the multi-router topologies configured in **Lab 7 (RIP)** and **Lab 8 (OSPF)** using Cisco Packet Tracer **Simulation Mode**. A separate `.pkt` file is not required as it directly demonstrates packet lifetime across these multi-hop routing paths.
+- **Implementation**: Performed directly on the multi-router topologies configured in **Program 7 (RIP)** and **Program 8 (OSPF)** using Cisco Packet Tracer **Simulation Mode**. A separate `.pkt` file is not required as it directly demonstrates packet lifetime across these multi-hop routing paths.
 - **Objective**: Observe that as an IP packet crosses each intermediary router hop, the router decrements the IP header **TTL (Time to Live)** field by exactly 1 before forwarding, preventing infinite routing loops.
 - **Observed TTL Progression**:
   1. **Hop 1 (PC0 Outbound)**: Initial packet generated with `TTL = 255`.
@@ -168,7 +173,7 @@ Comprehensive Cisco Packet Tracer simulations and network programming implementa
 
 ---
 
-### Lab 10: Address Resolution Protocol (ARP)
+### Program 10: Address Resolution Protocol (ARP)
 - **Packet File**: [`1BM24CS264-CN-LAB10.pkt`](1BM24CS264-CN-LAB10.pkt)
 - **Screenshots**: [`ARP Empty`](1BM24CS264-CN-LAB10-arp-empty.png) • [`ARP Resolved`](1BM24CS264-CN-LAB10-arp-resolved.png)
 - **Objective**: Construct a local area network to understand the concept and operation of ARP (mapping 32-bit IP addresses to 48-bit MAC hardware addresses).
@@ -186,31 +191,101 @@ Comprehensive Cisco Packet Tracer simulations and network programming implementa
 
 ---
 
-### Lab 11: Multi-Switch LAN / VLAN Topology
+### Program 11: Multi-Switch LAN / VLAN Topology
 - **Packet File**: [`1BM24CS264-CN-LAB11.pkt`](1BM24CS264-CN-LAB11.pkt)
 - **Screenshot**: [`1BM24CS264-CN-LAB11-output.png`](1BM24CS264-CN-LAB11-output.png)
 - **Objective**: Configure an enterprise multi-switch topology interconnecting multiple department hosts (PC0 to PC3). Verify broadcast domain separation and packet transmission.
 - **Expected Observation**: Switching tables forward unicast packets efficiently between designated endpoints, and ICMP connectivity tests pass with 0% packet loss.
 
 #### Screenshot:
-![Lab 11 Output](1BM24CS264-CN-LAB11-output.png)
+![Program 11 Output](1BM24CS264-CN-LAB11-output.png)
 
 ---
 
-### Lab 12: Wireless LAN (WLAN) Configuration
+### Program 12: Wireless LAN (WLAN) Configuration
 - **Packet File**: [`1BM24CS264-CN-LAB12.pkt`](1BM24CS264-CN-LAB12.pkt)
 - **Screenshot**: [`1BM24CS264-CN-LAB12-output.png`](1BM24CS264-CN-LAB12-output.png)
 - **Objective**: Configure a Wireless LAN (WLAN) network integrating a Linksys WRT300N Wireless Router, edge switch, fixed PC, and wireless laptops equipped with wireless NICs (WPC300N).
 - **Expected Observation**: Wireless clients associate over radio frequencies (SSID / wireless channel), obtain dynamic DHCP IP configurations, and successfully exchange packets across both wired and wireless infrastructure.
 
 #### Screenshot:
-![Lab 12 Output](1BM24CS264-CN-LAB12-output.png)
+![Program 12 Output](1BM24CS264-CN-LAB12-output.png)
 
 ---
 
-### Part B - Program 4: Cyclic Redundancy Check (CRC-CCITT) Error Detection
-- **Source Code**: [`1BM24CS264-CN-PartB_4.c`](1BM24CS264-CN-PartB_4.c)
-- **Objective**: Implement error detection using the Cyclic Redundancy Check (CRC) polynomial code in C (using CRC-CCITT or custom generator polynomial).
+### Program 13: Leaky Bucket Congestion Control Algorithm
+- **Source Code**: [`1BM24CS264-CN-PRG13-LeakyBucket.py`](1BM24CS264-CN-PRG13-LeakyBucket.py)
+- **Output Screenshot**: [`1BM24CS264-CN-PRG13-output.png`](1BM24CS264-CN-PRG13-output.png)
+- **Objective**: Implement the Leaky Bucket traffic shaping algorithm to prevent network congestion by regulating variable-rate incoming traffic into a constant, smoothed output rate.
+- **Algorithm**:
+  1. Initialize bucket capacity (`cap`), constant transmission / processing rate (`process`), and current stored packet count (`count = 0`).
+  2. For each time interval (second), receive incoming packets of size $P$:
+     - Add incoming packets to the buffer: `count += P`.
+     - If `count > cap`, calculate dropped packets: `drop = count - cap`, and clamp buffer to capacity: `count = cap`.
+     - Transmit packets at constant rate: `sent = min(count, process)`.
+     - Update remaining buffer: `count -= sent`.
+  3. After all incoming packets arrive, continue draining remaining buffered packets at constant rate until the bucket is empty (`count == 0`).
+
+#### How to Run:
+```bash
+python 1BM24CS264-CN-PRG13-LeakyBucket.py
+```
+
+#### Screenshot:
+![Program 13 Leaky Bucket Output](1BM24CS264-CN-PRG13-output.png)
+
+---
+
+### Program 14: TCP Socket Client-Server File Transfer
+- **Source Code**: [`1BM24CS264-CN-PRG14-TCP-FileTransfer.py`](1BM24CS264-CN-PRG14-TCP-FileTransfer.py)
+- **Output Screenshot**: [`1BM24CS264-CN-PRG14-output.png`](1BM24CS264-CN-PRG14-output.png)
+- **Objective**: Implement connection-oriented client-server communication using TCP stream sockets (`SOCK_STREAM`) where the client requests a specific file from the server and displays its contents upon reception.
+- **Operation**:
+  1. **Server**: Creates a TCP stream socket, binds to IP and port (`127.0.0.1:65432`), listens for connections, accepts incoming client connection, receives requested filename, reads file from disk, and sends file content over the connection.
+  2. **Client**: Connects to the server over TCP, sends requested filename (`sample.txt`), receives data buffer, and displays file contents.
+
+#### How to Run:
+```bash
+# Run complete standalone demonstration:
+python 1BM24CS264-CN-PRG14-TCP-FileTransfer.py
+
+# Or run server and client in separate terminals:
+python 1BM24CS264-CN-PRG14-TCP-FileTransfer.py --server
+python 1BM24CS264-CN-PRG14-TCP-FileTransfer.py --client sample.txt
+```
+
+#### Screenshot:
+![Program 14 TCP Output](1BM24CS264-CN-PRG14-output.png)
+
+---
+
+### Program 15: UDP Socket Client-Server File Transfer
+- **Source Code**: [`1BM24CS264-CN-PRG15-UDP-FileTransfer.py`](1BM24CS264-CN-PRG15-UDP-FileTransfer.py)
+- **Output Screenshot**: [`1BM24CS264-CN-PRG15-output.png`](1BM24CS264-CN-PRG15-output.png)
+- **Objective**: Implement connectionless client-server communication using UDP datagram sockets (`SOCK_DGRAM`) for lightweight file transfer without three-way handshake overhead.
+- **Operation**:
+  1. **Server**: Creates a UDP datagram socket, binds to port `5005`, waits to receive datagram with `recvfrom()`, extracts filename and client address, reads file content, and sends datagram reply back with `sendto()`.
+  2. **Client**: Creates UDP socket, sends filename datagram to server address, waits for response datagram, and displays received file content.
+
+#### How to Run:
+```bash
+# Run complete standalone demonstration:
+python 1BM24CS264-CN-PRG15-UDP-FileTransfer.py
+
+# Or run server and client in separate terminals:
+python 1BM24CS264-CN-PRG15-UDP-FileTransfer.py --server
+python 1BM24CS264-CN-PRG15-UDP-FileTransfer.py --client sample.txt
+```
+
+#### Screenshot:
+![Program 15 UDP Output](1BM24CS264-CN-PRG15-output.png)
+
+---
+
+### Program 16: Cyclic Redundancy Check (CRC-CCITT) Error Detection
+- **Source Code**: [`1BM24CS264-CN-PRG16-CRC.c`](1BM24CS264-CN-PRG16-CRC.c) *(also accessible as [`1BM24CS264-CN-PartB_4.c`](1BM24CS264-CN-PartB_4.c))*
+- **Output Screenshot**: [`1BM24CS264-CN-PRG16-output.png`](1BM24CS264-CN-PRG16-output.png)
+- **Objective**: Implement error detection using the Cyclic Redundancy Check (CRC) polynomial code in C using the CRC-CCITT generator polynomial ($x^{16} + x^{12} + x^5 + 1$).
 - **Algorithm**:
   1. Given a binary data word of length $k$ and a generator polynomial of length $n$.
   2. Append $(n - 1)$ zeros to the data word.
@@ -221,7 +296,7 @@ Comprehensive Cisco Packet Tracer simulations and network programming implementa
 
 #### How to Compile and Run:
 ```bash
-gcc -o crc 1BM24CS264-CN-PartB_4.c
+gcc -o crc 1BM24CS264-CN-PRG16-CRC.c
 ./crc
 ```
 
@@ -243,33 +318,25 @@ Message with checksum appended:
 
 Enter the received message:
 11010110111011001011010110
-Received polynomial is error-free
+Result: Received polynomial is error-free (No transmission error detected)
 ```
 
----
-
-### Part B - Programs Suite (Jupyter Notebook)
-- **File**: [`Part_B_Lab_Programs.ipynb`](Part_B_Lab_Programs.ipynb)
-- **Contents**:
-  1. **Leaky Bucket Traffic Shaping Algorithm**: Simulates packet arrival, queue buffer constraints, constant-rate packet departure, and packet drop tracking.
-  2. **TCP Socket File Transfer**: Client-server socket communication over TCP stream sockets for requesting and transferring text files.
-  3. **UDP Socket File Transfer**: Datagram-based socket communication over UDP for requesting and transmitting file content without connection overhead.
+#### Screenshot:
+![Program 16 CRC Output](1BM24CS264-CN-PRG16-output.png)
 
 ---
 
 ## How to Run the Simulations
 
-1. **Prerequisites**: Install **Cisco Packet Tracer** (v8.x recommended) and **GCC** (for C programs).
-2. **Open Topology**: Double-click any `.pkt` file or open it via **File → Open** in Cisco Packet Tracer.
-3. **Verify Links**: Ensure interface status lights transition from red/amber to green (spanning tree & link-up converged).
-4. **Interactive Tests**:
-   - Open any host PC, navigate to **Desktop → Command Prompt**, and issue `ping <target-ip>`.
-   - For web services (Lab 5), open **Desktop → Web Browser** and enter `http://www.mysite.com`.
-   - For remote management (Lab 6), open **Command Prompt** and enter `telnet 10.0.0.1`.
-5. **Simulation Mode Inspection (TTL / PDU Life)**:
-   - Click the **Simulation Mode** icon (bottom-right or `Shift + S`).
-   - Create a Simple PDU (shortcut `P`) and select source and destination.
-   - Click **Capture / Forward** step-by-step and click the animated packet envelope on any link or router to inspect Layer 2/3 headers and verify the TTL decrement.
+1. **Prerequisites**: Install **Cisco Packet Tracer** (v8.x recommended), **Python 3.x**, and **GCC** (for C programs).
+2. **Packet Tracer Simulations (Programs 1 to 12)**:
+   - Double-click any `.pkt` file or open it via **File → Open** in Cisco Packet Tracer.
+   - Verify interface status lights transition from red/amber to green.
+   - Test connectivity using **Command Prompt** (`ping <target-ip>`) or Packet Tracer PDU simulation mode.
+3. **Network Programming & Algorithms (Programs 13 to 16)**:
+   - Run Python programs: `python 1BM24CS264-CN-PRG13-LeakyBucket.py`, `python 1BM24CS264-CN-PRG14-TCP-FileTransfer.py`, `python 1BM24CS264-CN-PRG15-UDP-FileTransfer.py`.
+   - Compile and execute C program: `gcc -o crc 1BM24CS264-CN-PRG16-CRC.c && ./crc`.
+   - Alternatively, open and execute [`Part_B_Lab_Programs.ipynb`](Part_B_Lab_Programs.ipynb) directly in Google Colab or JupyterLab.
 
 ---
 
@@ -283,5 +350,6 @@ Received polynomial is error-free
 - Analyze packet lifetimes and verify hop-by-hop Time To Live (TTL) decrementation across routed networks.
 - Understand Address Resolution Protocol (ARP) mechanics for IP-to-MAC resolution.
 - Deploy unified wired and wireless networks using wireless access points and client laptop NICs.
+- Implement traffic shaping using the Leaky Bucket algorithm to smooth bursty traffic.
+- Design and implement client-server socket communication over TCP and UDP protocols in Python.
 - Programmatically implement modulo-2 polynomial division for CRC error detection in data communication.
-- Implement traffic shaping (Leaky Bucket) and network socket communication (TCP/UDP) in Python.
